@@ -1,2 +1,2 @@
 # new-repositoty
-This line was edited directly on GitHub.
+This line was edited on GitHub.
